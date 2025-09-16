@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Impacto no Pescoço - Ergonomia Digital</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Simulador de Impacto no Pescoço</h1>
+            <p class="subtitle">Descubra como a postura afeta sua coluna cervical ao usar dispositivos eletrônicos</p>
+        </header>
+
+        <main>
+            <div class="simulator-section">
+                <div class="visual-area">
+                    <div class="posture-display">
+                        <div class="head" id="head"></div>
+                        <div class="neck" id="neck"></div>
+                        <div class="shoulders"></div>
+                        <div class="device" id="device">📱</div>
+                    </div>
+                    
+                    <div class="force-indicator">
+                        <div class="force-bar" id="forceBar"></div>
+                        <div class="force-value" id="forceValue">5.5 kg</div>
+                    </div>
+                </div>
+
+                <div class="controls-area">
+                    <div class="angle-control">
+                        <label for="angleSlider">Ângulo de Inclinação da Cabeça:</label>
+                        <input type="range" id="angleSlider" min="0" max="60" value="0" step="1">
+                        <span id="angleDisplay">0°</span>
+                    </div>
+
+                    <div class="device-selector">
+                        <label>Dispositivo:</label>
+                        <div class="device-buttons">
+                            <button class="device-btn active" data-device="phone">📱 Celular</button>
+                            <button class="device-btn" data-device="laptop">💻 Notebook</button>
+                            <button class="device-btn" data-device="tablet">📱 Tablet</button>
+                        </div>
+                    </div>
+
+                    <div class="results-panel">
+                        <h3>Impacto Calculado:</h3>
+                        <div class="result-item">
+                            <span class="label">Força no Pescoço:</span>
+                            <span class="value" id="neckForce">5.5 kg</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="label">Aumento da Carga:</span>
+                            <span class="value" id="loadIncrease">0%</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="label">Risco:</span>
+                            <span class="value risk-level" id="riskLevel">Baixo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-card">
+                    <h3>🔬 Base Científica</h3>
+                    <p>Este simulador é baseado em estudos biomecânicos que demonstram como a inclinação da cabeça aumenta exponencialmente a força exercida sobre as vértebras cervicais.</p>
+                    <ul>
+                        <li><strong>0°:</strong> Peso natural da cabeça (~5.5 kg)</li>
+                        <li><strong>15°:</strong> Aproximadamente 12 kg de força</li>
+                        <li><strong>30°:</strong> Aproximadamente 18 kg de força</li>
+                        <li><strong>45°:</strong> Aproximadamente 22 kg de força</li>
+                        <li><strong>60°:</strong> Até 27 kg de força</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>⚠️ Síndrome do Pescoço de Texto</h3>
+                    <p>O uso prolongado de dispositivos eletrônicos com má postura pode causar:</p>
+                    <ul>
+                        <li>Dor no pescoço, cabeça e ombros</li>
+                        <li>Desgaste das estruturas da coluna</li>
+                        <li>Artrose precoce nas articulações</li>
+                        <li>Hérnia de disco cervical</li>
+                        <li>Tensão muscular crônica</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>💡 Dicas de Prevenção</h3>
+                    <ul>
+                        <li>Mantenha o dispositivo na altura dos olhos</li>
+                        <li>Faça pausas regulares a cada 30 minutos</li>
+                        <li>Pratique exercícios de alongamento cervical</li>
+                        <li>Use suportes para elevar a tela</li>
+                        <li>Mantenha os pés apoiados no chão</li>
+                        <li>Procure um especialista se sentir dor persistente</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Desenvolvido com base em estudos científicos sobre biomecânica cervical e ergonomia digital.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
